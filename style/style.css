@@ -1,0 +1,56 @@
+.cv{
+    background-color: rgb(47, 148, 173);
+    text-align: center;
+    color: white;
+    width: 60%;
+    margin:auto;
+  border-radius: 25px;
+}
+.about{
+      text-align: center;
+
+}
+.about img{
+    width: 150px;
+    height: 150px;
+    border: 5px solid blue;
+   object-fit: cover;
+   border-radius: 50%;
+}
+.front{
+    font-size: 20px;
+    color: rgb(60, 183, 192);
+}
+.about button{
+    padding: 20px 10px;
+    background-color: rgb(103, 150, 150);
+    border: none;
+    border-radius: 15px;
+}
+.skills{
+    text-align: center;
+}
+.skills h2{
+ background-color: red;
+ color: yellow;
+ width: 60%;
+ margin: auto;
+ border-radius: 25px;
+}
+.experience{
+   text-align: center;
+}
+.experience img{
+     width: 150px;
+    height: 150px;
+    border: 5px solid rgb(0, 255, 170);
+   object-fit: cover;
+   border-radius: 25%;
+}
+.contact{
+    background-color: rgb(56, 104, 235);
+    text-align: center;
+    width: 60%; 
+    margin: auto;
+  border-radius: 40px;
+}
